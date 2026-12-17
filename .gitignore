@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.bak
+主机数据/
+备份文件/
+自动备份/
+导出文件/
+上传合同/

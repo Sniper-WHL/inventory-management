@@ -1,0 +1,10 @@
+-r requirements-runtime.txt
+fastapi==0.162.0
+uvicorn==0.54.0
+argon2-cffi==25.1.0
+cryptography==50.0.2
+pystray==0.19.5
+Pillow==13.0.0
+six==1.17.0
+reportlab==5.1.0
+charset-normalizer==3.5.2

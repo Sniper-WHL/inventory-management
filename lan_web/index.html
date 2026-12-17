@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>库存管理</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/request-id.js"></script><script defer src="/assets/view-state.js"></script><script defer src="/assets/column-sizing.js"></script><script defer src="/assets/column-order.js"></script><script defer src="/assets/dashboard.js"></script><script defer src="/assets/app.js"></script><script defer src="/assets/business.js"></script></head>
+<body>
+<section id="login-screen" class="login-shell">
+  <div class="login-intro"><div class="company-logo-frame login-logo"><img class="company-logo" src="/assets/company-logo.jpg" alt="库存管理图标" width="1320" height="640"></div><p class="eyebrow">库存管理</p><h1>同一份库存，<br>协同有据。</h1><p>商品、批次与每一次出入库，<br>在这里保持清晰。</p><div class="intro-line"></div><small>公司局域网 · 主机集中保存</small></div>
+  <form id="login-form" class="login-card"><span class="eyebrow">欢迎回来</span><h2>登录库存工作台</h2>
+    <label>账号<input name="username" autocomplete="username" required maxlength="32" placeholder="输入账号"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required maxlength="128" placeholder="输入密码"></label>
+    <p id="login-info" class="auth-message" role="status"></p><p id="login-error" class="error" role="alert"></p><button type="submit" class="primary wide">登录</button>
+    <button type="button" class="quiet wide auth-switch" data-action="show-register">注册账号</button>
+  </form>
+  <form id="register-form" class="login-card" hidden><span class="eyebrow">创建个人账号</span><h2>注册账号</h2><p class="muted">注册后为只读查看员，权限由管理员调整。</p>
+    <label>账号<input name="username" autocomplete="username" required minlength="3" maxlength="32" placeholder="3～32 位英文字母、数字等"></label>
+    <label>姓名<input name="display_name" autocomplete="name" required maxlength="60" placeholder="输入你的姓名"></label>
+    <label>密码<input name="password" type="password" autocomplete="new-password" required minlength="6" maxlength="128" placeholder="至少 6 位"></label>
+    <label>确认密码<input name="confirm_password" type="password" autocomplete="new-password" required minlength="6" maxlength="128" placeholder="再次输入密码"></label>
+    <p id="register-error" class="error" role="alert"></p><button type="submit" class="primary wide">确认注册</button>
+    <button type="button" class="quiet wide auth-switch" data-action="show-login">返回登录</button>
+  </form>
+</section>
+<div id="workspace" hidden>
+  <header class="topbar"><div class="brand"><div class="company-logo-frame"><img class="company-logo" src="/assets/company-logo.jpg" alt="库存管理图标" width="1320" height="640"></div><div class="brand-copy"><strong class="company-name">库存管理</strong><span>库存管理工作台 <small id="version"></small></span></div></div><div class="user-tools"><span id="identity"></span><button data-action="password">修改我的密码</button><button data-action="logout">退出登录</button></div></header>
+  <main><div class="statusline"><span id="save-status">正在读取主机数据…</span><div><span id="connection">已连接主机</span><button data-action="refresh">刷新</button></div></div><div id="notice" role="status" hidden></div>
+  <section id="metrics" class="metrics"></section>
+  <nav id="tabs" class="tabs" aria-label="工作区"></nav>
+  <section id="content" class="content"></section>
+  </main>
+</div>
+<dialog id="dialog"><form id="dialog-form"><div class="dialog-head"><div><small id="dialog-kicker">库存工作台</small><h2 id="dialog-title"></h2></div><button type="button" data-action="close-dialog" aria-label="关闭">×</button></div><p id="dialog-intro" class="muted"></p><div id="dialog-fields" class="form-grid"></div><p id="dialog-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" data-action="logout" id="dialog-logout" hidden>退出登录</button><button type="button" data-action="close-dialog">取消</button><button id="dialog-submit" class="primary" type="submit">确认保存</button></div></form></dialog>
+<dialog id="column-order-dialog" aria-labelledby="column-order-title"><form id="column-order-form"><div class="dialog-head"><div><small>表格设置</small><h2 id="column-order-title">调整列顺序</h2></div><button type="button" data-action="column-cancel" aria-label="关闭列顺序设置">×</button></div><p class="muted">拖动列表排序，或使用上移、下移。</p><div class="column-order-toolbar"><button type="button" class="quiet" data-action="column-reset">恢复默认</button></div><ol id="column-order-list" class="column-order-list" aria-label="表格列顺序"></ol><div class="dialog-actions"><button type="button" data-action="column-cancel">取消</button><button class="primary" type="submit">保存顺序</button></div></form></dialog>
+<dialog id="shipment-preview-dialog" aria-labelledby="shipment-preview-title"><form id="shipment-preview-form"><div class="dialog-head"><div><small>尚未出库</small><h2 id="shipment-preview-title">送货单预览</h2></div><button type="button" data-action="shipment-preview-back" aria-label="关闭送货单预览">×</button></div><div id="shipment-preview-body"></div><p id="shipment-preview-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" data-action="shipment-preview-back">返回修改</button><button id="shipment-preview-confirm" type="submit" class="primary">确认出库并生成送货单</button></div></form></dialog>
+</body></html>

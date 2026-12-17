@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;background:#f1f4f8;color:#111;font:10pt/1.6 "Microsoft YaHei","Noto Sans SC",Arial,sans-serif}nav{display:flex;gap:12px;align-items:center;justify-content:center;padding:12px;background:white;border-bottom:1px solid #ddd;position:sticky;top:0}nav button,nav a{font:inherit;background:#2869e8;color:white;border:0;border-radius:6px;padding:9px 18px;text-decoration:none;cursor:pointer}nav a{background:#edf3ff;color:#23466c}main{background:white;width:210mm;max-width:100%;margin:20px auto;padding:12mm 19mm 18mm;overflow-wrap:anywhere}.logo{width:50mm;height:auto;display:block;margin-bottom:5mm}h1{font-size:14pt;font-weight:500;text-align:center;margin:0 0 2mm}h2{font-size:16pt;font-weight:500;text-align:center;margin:0 0 7mm}.customer{margin-bottom:5mm}p{margin:0 0 5mm}.meta{display:grid;grid-template-columns:45mm 89mm 1fr;gap:0;margin:0 0 2mm}.contact{display:grid;grid-template-columns:65mm 1fr;gap:0;margin-bottom:3mm}.meta span,.contact span{padding-right:2mm;min-width:0}table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:10pt}th,td{border:.6pt solid black;padding:3mm 1.7mm;vertical-align:middle;word-break:break-word;min-height:18mm}th{height:16mm;font-weight:500;text-align:center}td{height:18mm}td:first-child,td:nth-child(3),td:nth-child(5),td:nth-child(6){text-align:center}td:first-child,th:first-child{padding-left:.3mm;padding-right:.3mm}.seq{width:4.65%}.name{width:21.51%}.model{width:16.86%}.spec{width:23.26%}.unit{width:6.98%}.qty{width:9.30%}.note{width:17.44%}.remarks{border:.6pt solid black;border-top:0;padding:3mm 2mm;font-size:9pt}.signatures{display:grid;grid-template-columns:64mm 51mm 1fr;margin-top:10mm;gap:0;break-inside:avoid}@page{size:A4;margin:12mm 19mm 18mm}@media print{body{background:white}nav{display:none}main{width:auto;max-width:none;padding:0;margin:0;box-shadow:none}thead{display:table-header-group}tr{break-inside:avoid}.signatures{break-inside:avoid}h1,h2{break-after:avoid}}@media screen and (max-width:700px){main{padding:18px 10px;margin:0}h1{font-size:12pt}.meta,.contact{display:block}.meta span,.contact span{display:block}.signatures{display:flex;flex-wrap:wrap;gap:14px}table{font-size:8pt}th,td{padding:2mm .8mm}.logo{width:38mm}nav{justify-content:flex-start}}
+
+h1,h2,.customer,.intro,th,.signatures{font-weight:700}h2{font-size:14pt}.customer{font-size:12pt}.intro{text-indent:2em}u{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;padding:0 3px}nav{flex-wrap:wrap}.signatures u{white-space:normal}
+.withdrawn-banner{padding:10px 12px;margin-bottom:18px;border:2px solid #b84d5b;color:#9e3542;font-weight:700;overflow-wrap:anywhere}
+.meta-aligned>span:nth-child(-n+2){text-align:center;padding:0 2mm}
+@media screen and (max-width:700px){.meta.meta-aligned{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.delivery-fields{display:grid;gap:4mm;font-size:10.5pt}
+.delivery-info{grid-template-columns:minmax(0,48fr) minmax(0,76fr) minmax(0,40fr);margin-bottom:4mm}
+.delivery-contact{grid-template-columns:minmax(0,59fr) minmax(0,109fr);margin-bottom:5mm}
+.delivery-field{display:grid;grid-template-columns:19mm minmax(0,1fr);align-items:baseline;min-width:0}
+.delivery-info .delivery-field:nth-child(2){grid-template-columns:23mm minmax(0,1fr)}
+.delivery-info .delivery-field:nth-child(3){grid-template-columns:12mm minmax(0,1fr)}
+.delivery-field>span:first-child{white-space:nowrap}
+.delivery-value{display:block;min-width:0;min-height:1.6em;border-bottom:.5pt solid #111;overflow-wrap:anywhere}
+.delivery-value.centered{text-align:center}
+@media screen and (max-width:600px){
+  .delivery-info,.delivery-contact{grid-template-columns:minmax(0,1fr);row-gap:2mm}
+  .delivery-fields .delivery-field:nth-child(n){grid-template-columns:23mm minmax(0,1fr)}
+}

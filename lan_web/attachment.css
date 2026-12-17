@@ -1,0 +1,10 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;min-height:100%;background:#1e2530;color:#eef2f7;font:14px/1.5 "Microsoft YaHei",Arial,sans-serif}
+.attachment-view{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.attachment-toolbar{height:52px;display:flex;align-items:center;gap:20px;padding:0 24px;background:#151b24;border-bottom:1px solid #353d49}
+.attachment-toolbar span{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.attachment-toolbar a{flex:none;color:#c9dcff;text-decoration:none;padding:6px 12px;border:1px solid #52617a;border-radius:5px}
+.attachment-toolbar a:hover,.attachment-toolbar a:focus-visible{background:#2b3850;color:white}
+.attachment-preview{flex:1;display:flex;align-items:center;justify-content:center;min-width:0;padding:24px}
+.attachment-preview img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);object-fit:contain;box-shadow:0 4px 24px #0005}
+@media(max-width:600px){.attachment-toolbar{padding:0 12px;gap:12px}.attachment-preview{padding:12px}.attachment-preview img{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px)}}
